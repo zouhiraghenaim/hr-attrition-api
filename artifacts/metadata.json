@@ -2,15 +2,21 @@
   "target_name": "Attrition",
   "positive_label": "Yes",
   "negative_label": "No",
-  "decision_threshold": 0.7,
-  "best_cv_average_precision": 0.3797306272931954,
+  "positive_class_value": 1,
+  "negative_class_value": 0,
+  "decision_threshold": 0.24,
+  "threshold_selection": "Training-only out-of-fold probabilities; threshold maximizing F1",
+  "best_cv_average_precision": 0.39513835594146873,
   "best_params": {
-    "tree__ccp_alpha": 0.0018950628016387338,
-    "tree__class_weight": "balanced",
+    "tree__ccp_alpha": 0.0,
+    "tree__class_weight": null,
     "tree__criterion": "entropy",
-    "tree__max_depth": 5,
-    "tree__min_samples_leaf": 10
+    "tree__max_depth": 4,
+    "tree__min_samples_leaf": 1
   },
+  "model_depth": 4,
+  "model_node_count": 31,
+  "model_leaf_count": 16,
   "feature_columns": [
     "Age",
     "BusinessTravel",
@@ -46,14 +52,14 @@
   "dataset_filename": "WA_Fn-UseC_-HR-Employee-Attrition.csv",
   "random_state": 42,
   "test_metrics": {
-    "Accuracy": 0.7653061224489796,
-    "Balanced Accuracy": 0.7052717719011112,
-    "Precision": 0.3625,
-    "Recall": 0.6170212765957447,
-    "F1-score": 0.4566929133858268,
-    "ROC-AUC": 0.7113877164269102,
-    "Average Precision": 0.38156660117328317
+    "Accuracy": 0.7448979591836735,
+    "Balanced accuracy": 0.6414419846670687,
+    "Precision (Attrition=Yes)": 0.3108108108108108,
+    "Recall (Attrition=Yes)": 0.48936170212765956,
+    "F1 (Attrition=Yes)": 0.38016528925619836,
+    "ROC-AUC": 0.7038935308812128,
+    "Average Precision": 0.33102026994428213
   },
-  "created_utc": "2026-12-11T20:09:19.591402+00:00",
-  "sklearn_version": "1.6.1"
+  "sklearn_version": "1.6.1",
+  "created_utc": "2026-12-13T23:06:23.796755+00:00"
 }
